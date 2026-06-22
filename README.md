@@ -73,9 +73,6 @@ portfolio-risk-analysis/
 │
 ├── Portfolio_Risk_Analysis.ipynb
 ├── README.md
-├── requirements.txt
-├── data/
-└── figures/
 ```
 
 ## Author
